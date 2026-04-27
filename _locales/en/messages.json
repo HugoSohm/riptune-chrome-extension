@@ -1,0 +1,82 @@
+{
+  "appName": {
+    "message": "RipTune",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Download and analyze music directly with your RipTune app.",
+    "description": "The description of the extension"
+  },
+  "audioAnalyzer": {
+    "message": "Audio Analyzer",
+    "description": "Subtitle in header"
+  },
+  "openApp": {
+    "message": "Open RipTune App",
+    "description": "Tooltip for opening the desktop app"
+  },
+  "loading": {
+    "message": "Loading…",
+    "description": "Loading state text"
+  },
+  "unsupportedTitle": {
+    "message": "No supported URL detected",
+    "description": "Title when on a non-supported page"
+  },
+  "unsupportedSub": {
+    "message": "Navigate to a YouTube page to use RipTune.",
+    "description": "Instructions for non-supported pages"
+  },
+  "formatLabel": {
+    "message": "FORMAT",
+    "description": "Label for format selection"
+  },
+  "downloadAndAnalyze": {
+    "message": "Download & Analyze",
+    "description": "Primary action button label"
+  },
+  "downloadOnly": {
+    "message": "Download only",
+    "description": "Secondary action button label"
+  },
+  "analyzeOnly": {
+    "message": "Analyze only",
+    "description": "Secondary action button label"
+  },
+  "launching": {
+    "message": "Launching RipTune…",
+    "description": "Toast message when starting app"
+  },
+  "analyzing": {
+    "message": "Analyzing in RipTune...",
+    "description": "Toast message while analyzing"
+  },
+  "sentToApp": {
+    "message": "Sent to RipTune ✓",
+    "description": "Toast message after sending to app"
+  },
+  "errorApp": {
+    "message": "Could not reach RipTune",
+    "description": "Error toast message"
+  },
+  "analysisResult": {
+    "message": "BPM $bpm$ | Key $key$",
+    "description": "Toast message with analysis results",
+    "placeholders": {
+      "bpm": { "content": "$1" },
+      "key": { "content": "$2" }
+    }
+  },
+  "notificationTitle": {
+    "message": "Analysis Complete",
+    "description": "Title for browser notification"
+  },
+  "notificationMessage": {
+    "message": "BPM: $bpm$ | Key: $key$",
+    "description": "Body for browser notification",
+    "placeholders": {
+      "bpm": { "content": "$1" },
+      "key": { "content": "$2" }
+    }
+  }
+}

@@ -81,8 +81,8 @@ async function pollStatus(videoUrl) {
           chrome.notifications.create({
             type: "basic",
             iconUrl: "icons/icon128.png",
-            title: "Analysis Complete",
-            message: `BPM: ${data.bpm} | Key: ${data.key}`
+            title: chrome.i18n.getMessage('notificationTitle'),
+            message: chrome.i18n.getMessage('notificationMessage', [data.bpm, data.key])
           });
           
           clearInterval(interval);

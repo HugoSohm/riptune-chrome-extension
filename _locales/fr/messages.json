@@ -1,0 +1,82 @@
+{
+  "appName": {
+    "message": "RipTune",
+    "description": "Le nom de l'extension"
+  },
+  "appDesc": {
+    "message": "Téléchargez et analysez de la musique directement avec votre application RipTune.",
+    "description": "La description de l'extension"
+  },
+  "audioAnalyzer": {
+    "message": "Analyseur Audio",
+    "description": "Sous-titre dans l'en-tête"
+  },
+  "openApp": {
+    "message": "Ouvrir l'application RipTune",
+    "description": "Info-bulle pour ouvrir l'application de bureau"
+  },
+  "loading": {
+    "message": "Chargement…",
+    "description": "Texte d'état de chargement"
+  },
+  "unsupportedTitle": {
+    "message": "Aucune URL compatible détectée",
+    "description": "Titre lorsqu'on est sur une page non supportée"
+  },
+  "unsupportedSub": {
+    "message": "Accédez à une page YouTube pour utiliser RipTune.",
+    "description": "Instructions pour les pages non supportées"
+  },
+  "formatLabel": {
+    "message": "FORMAT",
+    "description": "Étiquette pour la sélection du format"
+  },
+  "downloadAndAnalyze": {
+    "message": "Télécharger & Analyser",
+    "description": "Libellé du bouton d'action principal"
+  },
+  "downloadOnly": {
+    "message": "Télécharger uniquement",
+    "description": "Libellé du bouton d'action secondaire"
+  },
+  "analyzeOnly": {
+    "message": "Analyser uniquement",
+    "description": "Libellé du bouton d'action secondaire"
+  },
+  "launching": {
+    "message": "Lancement de RipTune…",
+    "description": "Message toast au démarrage de l'application"
+  },
+  "analyzing": {
+    "message": "Analyse dans RipTune...",
+    "description": "Message toast pendant l'analyse"
+  },
+  "sentToApp": {
+    "message": "Envoyé à RipTune ✓",
+    "description": "Message toast après l'envoi à l'application"
+  },
+  "errorApp": {
+    "message": "Impossible de contacter RipTune",
+    "description": "Message toast d'erreur"
+  },
+  "analysisResult": {
+    "message": "BPM $bpm$ | Clé $key$",
+    "description": "Message toast avec les résultats de l'analyse",
+    "placeholders": {
+      "bpm": { "content": "$1" },
+      "key": { "content": "$2" }
+    }
+  },
+  "notificationTitle": {
+    "message": "Analyse terminée",
+    "description": "Titre de la notification du navigateur"
+  },
+  "notificationMessage": {
+    "message": "BPM : $bpm$ | Clé : $key$",
+    "description": "Corps de la notification du navigateur",
+    "placeholders": {
+      "bpm": { "content": "$1" },
+      "key": { "content": "$2" }
+    }
+  }
+}

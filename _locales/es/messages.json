@@ -1,0 +1,82 @@
+{
+  "appName": {
+    "message": "RipTune",
+    "description": "El nombre de la extensión"
+  },
+  "appDesc": {
+    "message": "Descarga y analiza música directamente con tu aplicación RipTune.",
+    "description": "La descripción de la extensión"
+  },
+  "audioAnalyzer": {
+    "message": "Analizador de Audio",
+    "description": "Subtítulo en el encabezado"
+  },
+  "openApp": {
+    "message": "Abrir la aplicación RipTune",
+    "description": "Información sobre herramientas para abrir la aplicación de escritorio"
+  },
+  "loading": {
+    "message": "Cargando…",
+    "description": "Texto de estado de carga"
+  },
+  "unsupportedTitle": {
+    "message": "No se ha detectado ninguna URL compatible",
+    "description": "Título cuando se está en una página no compatible"
+  },
+  "unsupportedSub": {
+    "message": "Ve a una página de YouTube para usar RipTune.",
+    "description": "Instrucciones para páginas no compatibles"
+  },
+  "formatLabel": {
+    "message": "FORMATO",
+    "description": "Etiqueta para la selección de formato"
+  },
+  "downloadAndAnalyze": {
+    "message": "Descargar y Analizar",
+    "description": "Etiqueta del botón de acción principal"
+  },
+  "downloadOnly": {
+    "message": "Solo descargar",
+    "description": "Etiqueta del botón de acción secundaria"
+  },
+  "analyzeOnly": {
+    "message": "Solo analizar",
+    "description": "Etiqueta del botón de acción secundaria"
+  },
+  "launching": {
+    "message": "Iniciando RipTune…",
+    "description": "Mensaje emergente al iniciar la aplicación"
+  },
+  "analyzing": {
+    "message": "Analizando en RipTune...",
+    "description": "Mensaje emergente durante el análisis"
+  },
+  "sentToApp": {
+    "message": "Enviado a RipTune ✓",
+    "description": "Mensaje emergente después de enviar a la aplicación"
+  },
+  "errorApp": {
+    "message": "No se pudo contactar con RipTune",
+    "description": "Mensaje emergente de error"
+  },
+  "analysisResult": {
+    "message": "BPM $bpm$ | Tono $key$",
+    "description": "Mensaje emergente con los resultados del análisis",
+    "placeholders": {
+      "bpm": { "content": "$1" },
+      "key": { "content": "$2" }
+    }
+  },
+  "notificationTitle": {
+    "message": "Análisis completado",
+    "description": "Título de la notificación del navegador"
+  },
+  "notificationMessage": {
+    "message": "BPM: $bpm$ | Tono: $key$",
+    "description": "Cuerpo de la notificación del navegador",
+    "placeholders": {
+      "bpm": { "content": "$1" },
+      "key": { "content": "$2" }
+    }
+  }
+}

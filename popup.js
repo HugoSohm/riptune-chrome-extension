@@ -44,6 +44,29 @@ function detectPlatform(url) {
   return null;
 }
 
+function applyI18n() {
+  // Elements with data-i18n
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    const message = chrome.i18n.getMessage(key);
+    if (message) el.textContent = message;
+  });
+
+  // Elements with data-i18n-title
+  document.querySelectorAll('[data-i18n-title]').forEach(el => {
+    const key = el.getAttribute('data-i18n-title');
+    const message = chrome.i18n.getMessage(key);
+    if (message) el.title = message;
+  });
+
+  // Elements with data-i18n-aria
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+    const key = el.getAttribute('data-i18n-aria');
+    const message = chrome.i18n.getMessage(key);
+    if (message) el.setAttribute('aria-label', message);
+  });
+}
+
 function getPlatformIcon(platform) {
   switch (platform) {
     case 'youtube':
@@ -83,7 +106,7 @@ async function triggerAction(action) {
   if (!currentUrl || !isSupported) return;
 
   setButtonsLoading(true);
-  showToast('Launching RipTune…');
+  showToast(chrome.i18n.getMessage('launching'));
 
   try {
     const response = await chrome.runtime.sendMessage({
@@ -95,18 +118,18 @@ async function triggerAction(action) {
 
     if (response?.success) {
       if (action === 'analyze' || action === 'both') {
-        showToast('Analyzing in RipTune...', 'success');
+        showToast(chrome.i18n.getMessage('analyzing'), 'success');
         // keep buttons loading until we get ANALYSIS_COMPLETE
       } else {
-        showToast('Sent to RipTune ✓');
+        showToast(chrome.i18n.getMessage('sentToApp'));
         setTimeout(() => setButtonsLoading(false), 1500);
       }
     } else {
-      showToast('Could not reach RipTune', 'error');
+      showToast(chrome.i18n.getMessage('errorApp'), 'error');
       setTimeout(() => setButtonsLoading(false), 1500);
     }
   } catch (err) {
-    showToast('Could not reach RipTune', 'error');
+    showToast(chrome.i18n.getMessage('errorApp'), 'error');
     console.error('[RipTune Popup]', err);
     setTimeout(() => setButtonsLoading(false), 1500);
   }
@@ -114,7 +137,7 @@ async function triggerAction(action) {
 
 // ---- Page info loading ----
 async function loadPageInfo() {
-  urlTitle.textContent = 'Loading…';
+  urlTitle.textContent = chrome.i18n.getMessage('loading');
   urlDomain.textContent = '—';
 
   let info = { url: '', title: '', thumbnail: null, channel: null, duration: null };
@@ -219,9 +242,10 @@ btnOpenApp.addEventListener('click', () => {
 chrome.runtime.onMessage.addListener((message) => {
   if (message.type === 'ANALYSIS_COMPLETE') {
     setButtonsLoading(false);
-    showToast(`BPM ${message.bpm} | Key ${message.key}`, 'success');
+    showToast(chrome.i18n.getMessage('analysisResult', [message.bpm, message.key]), 'success');
   }
 });
 
 // ---- Init ----
+applyI18n();
 loadPageInfo();
