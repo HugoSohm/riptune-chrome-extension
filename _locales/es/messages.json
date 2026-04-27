@@ -63,8 +63,12 @@
     "message": "BPM $bpm$ | Tono $key$",
     "description": "Mensaje emergente con los resultados del análisis",
     "placeholders": {
-      "bpm": { "content": "$1" },
-      "key": { "content": "$2" }
+      "bpm": {
+        "content": "$1"
+      },
+      "key": {
+        "content": "$2"
+      }
     }
   },
   "notificationTitle": {
@@ -72,11 +76,18 @@
     "description": "Título de la notificación del navegador"
   },
   "notificationMessage": {
-    "message": "BPM: $bpm$ | Tono: $key$",
+    "message": "$title$\nBPM $bpm$ | Key $key$",
     "description": "Cuerpo de la notificación del navegador",
     "placeholders": {
-      "bpm": { "content": "$1" },
-      "key": { "content": "$2" }
+      "title": {
+        "content": "$1"
+      },
+      "bpm": {
+        "content": "$2"
+      },
+      "key": {
+        "content": "$3"
+      }
     }
   }
 }

@@ -59,7 +59,7 @@ async function openDeepLink(videoUrl, action, format) {
 
 const activePolls = {};
 
-async function pollStatus(videoUrl) {
+async function pollStatus(videoUrl, title) {
   if (activePolls[videoUrl]) return;
   activePolls[videoUrl] = true;
   
@@ -82,7 +82,7 @@ async function pollStatus(videoUrl) {
             type: "basic",
             iconUrl: "icons/icon128.png",
             title: chrome.i18n.getMessage('notificationTitle'),
-            message: chrome.i18n.getMessage('notificationMessage', [data.bpm, data.key])
+            message: chrome.i18n.getMessage('notificationMessage', [title || 'Audio', data.bpm, data.key])
           });
           
           clearInterval(interval);
@@ -109,11 +109,11 @@ async function pollStatus(videoUrl) {
 // Listen for messages from the popup
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (message.type === 'OPEN_RIPTUNE') {
-    const { url, action, format } = message;
+    const { url, action, format, title } = message;
     openDeepLink(url, action, format || 'mp3')
       .then(() => {
         if (action === 'analyze' || action === 'both') {
-          pollStatus(url);
+          pollStatus(url, title);
         }
         sendResponse({ success: true });
       })
@@ -149,20 +149,3 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     return true;
   }
 });
-
-// Listen for tab updates to notify the popup when on a supported page
-chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
-  if (changeInfo.status === 'complete' && tab.active) {
-    const supported = isSupportedUrl(tab.url);
-    chrome.action.setBadgeText({ text: supported ? '' : '' });
-  }
-});
-
-function isSupportedUrl(url) {
-  if (!url) return false;
-  return (
-    url.includes('youtube.com/watch') ||
-    url.includes('youtube.com/shorts') ||
-    url.includes('music.youtube.com')
-  );
-}

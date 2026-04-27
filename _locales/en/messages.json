@@ -72,11 +72,12 @@
     "description": "Title for browser notification"
   },
   "notificationMessage": {
-    "message": "BPM: $bpm$ | Key: $key$",
+    "message": "$title$\nBPM $bpm$ | Key $key$",
     "description": "Body for browser notification",
     "placeholders": {
-      "bpm": { "content": "$1" },
-      "key": { "content": "$2" }
+      "title": { "content": "$1" },
+      "bpm": { "content": "$2" },
+      "key": { "content": "$3" }
     }
   }
 }

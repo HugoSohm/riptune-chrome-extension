@@ -112,6 +112,7 @@ async function triggerAction(action) {
     const response = await chrome.runtime.sendMessage({
       type: 'OPEN_RIPTUNE',
       url: currentUrl,
+      title: urlTitle.textContent,
       action,
       format: selectedFormat
     });

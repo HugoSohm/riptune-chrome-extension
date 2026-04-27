@@ -63,8 +63,12 @@
     "message": "BPM $bpm$ | Clé $key$",
     "description": "Message toast avec les résultats de l'analyse",
     "placeholders": {
-      "bpm": { "content": "$1" },
-      "key": { "content": "$2" }
+      "bpm": {
+        "content": "$1"
+      },
+      "key": {
+        "content": "$2"
+      }
     }
   },
   "notificationTitle": {
@@ -72,11 +76,18 @@
     "description": "Titre de la notification du navigateur"
   },
   "notificationMessage": {
-    "message": "BPM : $bpm$ | Clé : $key$",
-    "description": "Corps de la notification du navigateur",
+    "message": "$title$\nBPM $bpm$ | Key $key$",
+    "description": "Corps de la notification",
     "placeholders": {
-      "bpm": { "content": "$1" },
-      "key": { "content": "$2" }
+      "title": {
+        "content": "$1"
+      },
+      "bpm": {
+        "content": "$2"
+      },
+      "key": {
+        "content": "$3"
+      }
     }
   }
 }
