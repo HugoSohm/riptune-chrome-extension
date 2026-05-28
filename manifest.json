@@ -3,7 +3,7 @@
   "name": "__MSG_appName__",
   "short_name": "__MSG_appName__",
   "description": "__MSG_appDesc__",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "default_locale": "en",
   "author": "Hugo Sohm",
   "icons": {
@@ -20,7 +20,7 @@
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     },
-    "default_title": "RipTune"
+    "default_title": "Riptune Companion"
   },
   "background": {
     "service_worker": "background.js",
@@ -35,6 +35,7 @@
     "https://www.youtube.com/*",
     "https://youtube.com/*",
     "https://music.youtube.com/*",
+    "https://soundcloud.com/*",
     "http://127.0.0.1:4774/*"
   ],
   "content_scripts": [
@@ -42,7 +43,8 @@
       "matches": [
         "https://www.youtube.com/*",
         "https://youtube.com/*",
-        "https://music.youtube.com/*"
+        "https://music.youtube.com/*",
+        "https://soundcloud.com/*"
       ],
       "js": [
         "content.js"

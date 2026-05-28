@@ -1,19 +1,27 @@
 {
   "appName": {
-    "message": "RipTune",
+    "message": "Riptune Companion",
     "description": "El nombre de la extensión"
   },
   "appDesc": {
-    "message": "Descarga y analiza música directamente con tu aplicación RipTune.",
+    "message": "Puente entre tu navegador y la aplicación Riptune de escritorio — envía pistas de YouTube y SoundCloud para descargar o analizar con un clic.",
     "description": "La descripción de la extensión"
   },
-  "audioAnalyzer": {
-    "message": "Analizador de Audio",
-    "description": "Subtítulo en el encabezado"
+  "headerSub": {
+    "message": "Puente Escritorio",
+    "description": "Subtítulo mostrado en el encabezado del popup"
   },
   "openApp": {
-    "message": "Abrir la aplicación RipTune",
+    "message": "Abrir Riptune Desktop",
     "description": "Información sobre herramientas para abrir la aplicación de escritorio"
+  },
+  "sectionPage": {
+    "message": "Página Actual",
+    "description": "Encabezado de sección sobre la tarjeta URL"
+  },
+  "sectionAction": {
+    "message": "Acciones",
+    "description": "Encabezado de sección sobre los botones de acción"
   },
   "loading": {
     "message": "Cargando…",
@@ -24,7 +32,7 @@
     "description": "Título cuando se está en una página no compatible"
   },
   "unsupportedSub": {
-    "message": "Ve a una página de YouTube para usar RipTune.",
+    "message": "Ve a una página de YouTube o SoundCloud para usar Riptune.",
     "description": "Instrucciones para páginas no compatibles"
   },
   "formatLabel": {
@@ -32,43 +40,43 @@
     "description": "Etiqueta para la selección de formato"
   },
   "downloadAndAnalyze": {
-    "message": "Descargar y Analizar",
-    "description": "Etiqueta del botón de acción principal"
+    "message": "Descargar y analizar",
+    "description": "Etiqueta del bouton de acción principal"
   },
   "downloadOnly": {
-    "message": "Solo descargar",
+    "message": "Descargar",
     "description": "Etiqueta del botón de acción secundaria"
   },
   "analyzeOnly": {
-    "message": "Solo analizar",
+    "message": "Analizar",
     "description": "Etiqueta del botón de acción secundaria"
   },
+  "downloadPlaylist": {
+    "message": "Descargar playlist",
+    "description": "Etiqueta del botón para descargar playlist"
+  },
   "launching": {
-    "message": "Iniciando RipTune…",
+    "message": "Iniciando Riptune…",
     "description": "Mensaje emergente al iniciar la aplicación"
   },
   "analyzing": {
-    "message": "Analizando en RipTune...",
+    "message": "Analizando en Riptune...",
     "description": "Mensaje emergente durante el análisis"
   },
   "sentToApp": {
-    "message": "Enviado a RipTune ✓",
+    "message": "Enviado a Riptune ✓",
     "description": "Mensaje emergente después de enviar a la aplicación"
   },
   "errorApp": {
-    "message": "No se pudo contactar con RipTune",
+    "message": "No se pudo contactar con Riptune",
     "description": "Mensaje emergente de error"
   },
   "analysisResult": {
     "message": "BPM $bpm$ | Tono $key$",
     "description": "Mensaje emergente con los resultados del análisis",
     "placeholders": {
-      "bpm": {
-        "content": "$1"
-      },
-      "key": {
-        "content": "$2"
-      }
+      "bpm": { "content": "$1" },
+      "key": { "content": "$2" }
     }
   },
   "notificationTitle": {
@@ -79,15 +87,9 @@
     "message": "$title$\nBPM $bpm$ | Key $key$",
     "description": "Cuerpo de la notificación del navegador",
     "placeholders": {
-      "title": {
-        "content": "$1"
-      },
-      "bpm": {
-        "content": "$2"
-      },
-      "key": {
-        "content": "$3"
-      }
+      "title": { "content": "$1" },
+      "bpm":   { "content": "$2" },
+      "key":   { "content": "$3" }
     }
   }
 }

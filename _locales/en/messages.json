@@ -1,19 +1,27 @@
 {
   "appName": {
-    "message": "RipTune",
+    "message": "Riptune Companion",
     "description": "The name of the extension"
   },
   "appDesc": {
-    "message": "Download and analyze music directly with your RipTune app.",
+    "message": "Bridge between your browser and the Riptune desktop app — send YouTube & SoundCloud tracks for download or analysis in one click.",
     "description": "The description of the extension"
   },
-  "audioAnalyzer": {
-    "message": "Audio Analyzer",
-    "description": "Subtitle in header"
+  "headerSub": {
+    "message": "Desktop Bridge",
+    "description": "Subtitle shown in the popup header"
   },
   "openApp": {
-    "message": "Open RipTune App",
-    "description": "Tooltip for opening the desktop app"
+    "message": "Open Riptune Desktop",
+    "description": "Tooltip for the open-app button"
+  },
+  "sectionPage": {
+    "message": "Current Page",
+    "description": "Section header above the URL card"
+  },
+  "sectionAction": {
+    "message": "Actions",
+    "description": "Section header above the action buttons"
   },
   "loading": {
     "message": "Loading…",
@@ -24,7 +32,7 @@
     "description": "Title when on a non-supported page"
   },
   "unsupportedSub": {
-    "message": "Navigate to a YouTube page to use RipTune.",
+    "message": "Navigate to a YouTube or SoundCloud page to use Riptune.",
     "description": "Instructions for non-supported pages"
   },
   "formatLabel": {
@@ -32,31 +40,35 @@
     "description": "Label for format selection"
   },
   "downloadAndAnalyze": {
-    "message": "Download & Analyze",
+    "message": "Download & analyze",
     "description": "Primary action button label"
   },
   "downloadOnly": {
-    "message": "Download only",
+    "message": "Download",
     "description": "Secondary action button label"
   },
   "analyzeOnly": {
-    "message": "Analyze only",
+    "message": "Analyze",
     "description": "Secondary action button label"
   },
+  "downloadPlaylist": {
+    "message": "Download playlist",
+    "description": "Button label for playlist download"
+  },
   "launching": {
-    "message": "Launching RipTune…",
+    "message": "Launching Riptune…",
     "description": "Toast message when starting app"
   },
   "analyzing": {
-    "message": "Analyzing in RipTune...",
+    "message": "Analyzing in Riptune...",
     "description": "Toast message while analyzing"
   },
   "sentToApp": {
-    "message": "Sent to RipTune ✓",
+    "message": "Sent to Riptune ✓",
     "description": "Toast message after sending to app"
   },
   "errorApp": {
-    "message": "Could not reach RipTune",
+    "message": "Could not reach Riptune",
     "description": "Error toast message"
   },
   "analysisResult": {
@@ -76,8 +88,8 @@
     "description": "Body for browser notification",
     "placeholders": {
       "title": { "content": "$1" },
-      "bpm": { "content": "$2" },
-      "key": { "content": "$3" }
+      "bpm":   { "content": "$2" },
+      "key":   { "content": "$3" }
     }
   }
 }
